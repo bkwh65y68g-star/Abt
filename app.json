@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Anchor Form Takeoff",
+    "slug": "anchor-form-takeoff",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.anchorformtakeoff",
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "Connect to the takeoff analysis server on your local network."
+      }
+    },
+    "android": {
+      "package": "com.example.anchorformtakeoff"
+    }
+  }
+}
